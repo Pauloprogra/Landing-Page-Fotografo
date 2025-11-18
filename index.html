@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Lucas Silveira</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-content">
+            <a href="#inicio" class="logo">Lucas Silveira</a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio">Início</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#sobre">Sobre Mim</a>
+                <a href="#contato" class="cta-nav">Contato</a>
+            </nav>
+            <button class="hamburger" id="hamburger">☰</button>
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <h1 class="hero-title">Capturando Histórias com Elegância.</h1>
+                <p class="hero-subtitle">Fotografia Profissional com foco em emoção e qualidade.</p>
+                </div>
+        </section>
+
+        <section class="portfolio" id="portfolio">
+            <div class="container">
+                <h2 class="section-title">Portfólio</h2>
+                <p class="section-subtitle">Uma seleção dos meus melhores trabalhos, priorizando a composição e a luz.</p>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-full="img/full1.jpg">
+                        <img src="thumb1.jpg" alt="Foto 1: Exemplo de fotografia minimalista">
+                    </div>
+                    <div class="gallery-item" data-full="img/full2.jpg">
+                        <img src="thumb2.jpg" alt="Foto 2: Exemplo de fotografia de retrato">
+                    </div>
+                    <div class="gallery-item" data-full="img/full3.jpg">
+                        <img src="thumb3.jpg" alt="Foto 3: Exemplo de fotografia de casamento">
+                    </div>
+                    <div class="gallery-item" data-full="img/full4.jpg">
+                        <img src="thumb4.jpg" alt="Foto 4: Exemplo de fotografia de paisagem">
+                    </div>
+                    <div class="gallery-item" data-full="img/full5.jpg">
+                        <img src="thumb5.jpg" alt="Foto 5: Exemplo de fotografia de eventos">
+                    </div>
+                    <div class="gallery-item" data-full="img/full6.jpg">
+                        <img src="thumb6.jpg" alt="Foto 6: Exemplo de fotografia gastronômica">
+                    </div>
+                    <div class="gallery-item" data-full="img/full7.jpg">
+                        <img src="thumb7.jpg" alt="Foto 7: Exemplo de fotografia de arquitetura">
+                    </div>
+                    <div class="gallery-item" data-full="img/full8.jpg">
+                        <img src="thumb8.jpg" alt="Foto 8: Exemplo de fotografia P&B">
+                    </div>
+                    <div class="gallery-item" data-full="img/full9.jpg">
+                        <img src="thumb9.jpg" alt="Foto 9: Exemplo de fotografia de moda">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="sobre">
+            <div class="container about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre Mim</h2>
+                    <p>Meu nome é Lucas Silveira e sou fotógrafo profissional há 5 anos. Minha paixão é capturar a essência dos momentos, transformando luz, composição e emoção em arte. Acredito que a simplicidade e a elegância são a chave para contar uma história visualmente poderosa.</p>
+                    <p>Especializado em Fotografia profissional, com foco em qualidade visual e portfólio online, busco sempre a perfeição técnica e a autenticidade emocional em cada clique. Disponível para projetos em todo o país.</p>
+                </div>
+                <div class="photographer-photo">
+                    <img src="fotografo.jpg" alt="Foto do fotógrafo [Seu Nome]">
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-section" id="contato">
+            <div class="container">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-subtitle">Vamos conversar sobre o seu próximo projeto. Preencha o formulário e responderei em breve.</p>
+
+                <form class="contact-form">
+                    <input type="text" placeholder="Seu Nome Completo" required>
+                    <input type="email" placeholder="Seu Melhor E-mail" required>
+                    <textarea placeholder="Conte-me sobre o tipo de ensaio/projeto que você procura." required></textarea>
+                    <button type="submit" class="btn-cta">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2024 Seu Nome Fotografia. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon">Instagram</a>
+                <a href="#" class="social-icon">Facebook</a>
+                <a href="#" class="social-icon">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="imageModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img src="" id="fullImage" alt="Imagem ampliada">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
